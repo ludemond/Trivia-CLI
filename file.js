@@ -11,23 +11,23 @@ let currentQuestion = 0;
 // Questions stored as objects inside an array
 const questions = [
   {
-    question: "Which language runs in a web browser?",
-    choices: ["A. Java", "B. C", "C. Python", "D. JavaScript"],
+    question: "Who is your Technical Mentor?",
+    choices: ["A. Ian", "B. Othiambo", "C. Mwecheche", "D. Nancy"],
     answer: "D",
   },
   {
-    question: "What does CLI stand for?",
+    question: "Which attendanceis best according to your TM?",
     choices: [
-      "A. Command Line Interface",
-      "B. Computer Linked Interface",
-      "C. Control Line Input",
-      "D. Code Language Interface",
+      "A. Above 90%",
+      "B. 50%",
+      "C. Any attendance is good",
+      "D. zero attendance",
     ],
     answer: "A",
   },
   {
-    question: "Which symbol is used for comments in JavaScript?",
-    choices: ["A. //", "B. ##", "C. <!-- -->", "D. **"],
+    question: "Which program suites a fulltime working person?",
+    choices: ["A. Online Part-time", "B. Physical Full-time", "C. Full-time Online", "D. None of the above"],
     answer: "A",
   },
 ];
